@@ -1,0 +1,12 @@
+PyQt6
+faster-whisper
+pyaudiowpatch
+numpy
+torch
+sounddevice
+resampy
+transformers
+sentencepiece
+huggingface-hub
+sacremoses
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128

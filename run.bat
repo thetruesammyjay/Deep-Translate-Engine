@@ -1,0 +1,1 @@
+conda activate deep-translate-engine && python main.py
